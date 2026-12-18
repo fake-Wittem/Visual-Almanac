@@ -166,7 +166,7 @@ function applyDraft() {
           ><span>{{ favorites ? '份收藏' : '份风格档案' }}</span></span
         >
       </div>
-      <nav class="catalog-chapters" aria-label="档案分类">
+      <nav v-scrollbars class="catalog-chapters" aria-label="档案分类">
         <button
           :class="{ selected: !filters.category }"
           :aria-pressed="!filters.category"
@@ -306,7 +306,7 @@ function applyDraft() {
         <h2>筛选风格</h2>
         <button class="icon-button" aria-label="取消筛选" @click="drawer = false"><X /></button>
       </div>
-      <div class="drawer-body"><FilterPanel v-model="draft" :items="base" /></div>
+      <div v-scrollbars class="drawer-body"><FilterPanel v-model="draft" :items="base" /></div>
       <div class="drawer-footer">
         <button
           class="text-button"

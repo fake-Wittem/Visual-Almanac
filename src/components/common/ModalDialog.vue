@@ -32,6 +32,7 @@ onBeforeUnmount(release)
   <Teleport to="body">
     <MotionTransition preset="modal" @before-enter="show" @after-leave="release">
       <dialog
+        v-scrollbars
         v-if="open"
         ref="el"
         :class="['modal', kind]"

@@ -92,6 +92,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', outside))
       <div v-if="open" class="select-popup" :class="{ 'opens-above': above }">
         <p class="select-caption">{{ label }}方式</p>
         <ul
+          v-scrollbars
           :id="id"
           ref="list"
           role="listbox"

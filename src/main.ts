@@ -1,10 +1,11 @@
 import { createApp } from 'vue'
 import App from './app/App.vue'
 import { router } from './app/router'
+import { installScrollbars } from './composables/useScrollbars'
 import './styles/main.css'
 import './styles/motion.css'
 import './styles/cabinet.css'
 import './styles/cabinet/home.css'
 import './styles/cabinet/records.css'
 import './styles/cabinet/back-to-top.css'
-createApp(App).use(router).mount('#app')
+createApp(App).use(installScrollbars).use(router).mount('#app')

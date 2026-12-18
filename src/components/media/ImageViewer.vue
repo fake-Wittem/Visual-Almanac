@@ -82,6 +82,7 @@ function move(e: PointerEvent) {
       </div>
       <div
         ref="stage"
+        v-scrollbars
         class="viewer-stage"
         :class="{ zoomed: zoom > 1 }"
         @pointerdown="start"

@@ -422,7 +422,6 @@
   margin: 0 0 28px;
   border-bottom: 1px solid #b7af9a;
   overflow-x: auto;
-  scrollbar-width: thin;
 }
 .catalog-chapters button {
   white-space: nowrap;
@@ -544,7 +543,7 @@
   z-index: 20;
   background: var(--paper) url('/images/cabinet/paper.webp') center/1000px;
 }
-.dossier-tabs a:last-child {
+.dossier-tabs a:last-of-type {
   margin-left: auto;
   display: flex;
   gap: 14px;
@@ -669,7 +668,7 @@
     overflow-x: auto;
     white-space: nowrap;
   }
-  .dossier-tabs a:last-child {
+  .dossier-tabs a:last-of-type {
     display: none;
   }
 }

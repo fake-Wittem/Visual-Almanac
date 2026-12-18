@@ -1,4 +1,5 @@
 @import './tokens.css';
+@import './scrollbars.css';
 * {
   box-sizing: border-box;
 }
@@ -1177,8 +1178,6 @@ legend {
   background: var(--paper);
   border-radius: 8px;
   box-shadow: 0 20px 80px #2d342b40;
-  scrollbar-color: var(--accent) var(--hover);
-  scrollbar-width: thin;
 }
 .modal::backdrop {
   background: #2d342b80;
@@ -1206,8 +1205,6 @@ legend {
   border-top: 1px solid var(--line);
 }
 .drawer-body {
-  scrollbar-color: var(--accent) var(--hover);
-  scrollbar-width: thin;
   padding: 0 24px 20px;
   overflow: auto;
   max-height: 60dvh;
@@ -1253,8 +1250,6 @@ legend {
 }
 .viewer-stage {
   background: var(--hover);
-  scrollbar-color: var(--accent) var(--hover);
-  scrollbar-width: thin;
   flex: 1;
   min-height: 0;
   overflow: auto;

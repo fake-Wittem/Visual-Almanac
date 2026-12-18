@@ -47,7 +47,7 @@ watch(
       </div>
       <FavoriteButton :id="style.id" :name="style.name" labeled />
     </header>
-    <nav class="dossier-tabs" aria-label="档案章节">
+    <nav v-scrollbars class="dossier-tabs" aria-label="档案章节">
       <a href="#reference">01 图像与配色</a><a href="#observations">02 设计观察</a
       ><a href="#history">03 风格溯源</a
       ><RouterLink v-if="nextStyle" :to="`/styles/${nextStyle.id}`"

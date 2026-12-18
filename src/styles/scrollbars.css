@@ -1,0 +1,32 @@
+@import 'overlayscrollbars/overlayscrollbars.css';
+
+.os-scrollbar.os-theme-almanac {
+  --os-size: 12px;
+  --os-padding-perpendicular: 3px;
+  --os-padding-axis: 3px;
+  --os-handle-border-radius: 999px;
+  --os-handle-bg: var(--muted);
+  --os-handle-bg-hover: var(--accent);
+  --os-handle-bg-active: var(--ink);
+  --os-handle-interactive-area-offset: 3px;
+  transition: opacity var(--motion-fast) ease-out;
+}
+
+/* Keep the transparent rail hoverable while the handle is idle. */
+.os-theme-almanac.os-scrollbar-visible.os-scrollbar-auto-hide-hidden {
+  visibility: visible;
+}
+.os-theme-almanac.os-scrollbar-visible.os-scrollbar-auto-hide-hidden:not(:hover) {
+  transition-duration: var(--motion-layout-duration);
+}
+.os-theme-almanac.os-scrollbar-visible:hover {
+  opacity: 1;
+}
+
+/* Preserve native dialog placement and the modal's window scroll lock. */
+dialog[data-overlayscrollbars] {
+  position: fixed;
+}
+html[data-overlayscrollbars]:has(dialog[open]) {
+  overflow: hidden;
+}
